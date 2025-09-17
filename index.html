@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Sarabia Portfolio</title>
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+	<header>
+		<nav class="navbar">
+			<div class="logo">Sarabia</div>
+			<ul class="nav-links">
+				<li><a href="#hero">Home</a></li>
+				<li><a href="#about">About</a></li>
+				<li><a href="#projects">Projects</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+			<div class="menu-toggle" id="menu-toggle">
+				<span></span><span></span><span></span>
+			</div>
+		</nav>
+	</header>
+	<section id="hero" class="hero">
+		<div class="hero-content">
+			<h1 style="display: flex; align-items: center; justify-content: center; gap: 1rem;">
+				<img src="544771842_668152419646256_5295796811761313767_n.jpg" alt="Arkent G. Sarabia" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; box-shadow: 0 2px 8px #232526;">
+				   <span style="display: flex; align-items: center; gap: 0.5rem;">
+					   <img src="509430059_606479805813518_3257830799855520142_n.jpg" alt="Gamer Avatar" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 12px #00fff7; margin-right: 0.5rem;">
+					   
+				   </span>
+			</h1>
+			<p>Creative Developer & Designer</p>
+			<a href="#projects" class="btn">View My Work</a>
+		</div>
+	</section>
+	<section id="about" class="about">
+		<h2>About Me</h2>
+		<p>Passionate about building beautiful and functional web experiences. Skilled in HTML, CSS, JavaScript, and modern frameworks.</p>
+	</section>
+	<section id="projects" class="projects">
+		<h2>Projects</h2>
+		<div class="project-list">
+			<div class="project-card">
+				<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Project 1">
+				<h3>Project One</h3>
+				<p>Modern landing page with smooth animations and responsive design.</p>
+			</div>
+			<div class="project-card">
+				<img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Project 2">
+				<h3>Project Two</h3>
+				<p>Portfolio website with interactive filtering and transitions.</p>
+			</div>
+			   <div class="project-card" id="project-three">
+				   <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Project 3">
+				   <h3>Project Three</h3>
+				   <p>Creative blog platform with dynamic effects and dark mode.</p>
+			   </div>
+		   </div>
+		   <!-- Modal for CV Resume -->
+		   <div id="cv-modal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(20,20,30,0.95); z-index:9999; justify-content:center; align-items:center;">
+			   <div style="position:relative; max-width:90vw; max-height:90vh; display:flex; flex-direction:column; align-items:center;">
+				   <img src="Modern Minimalist CV Resume-1.png" alt="CV Resume" style="max-width:100%; max-height:80vh; border-radius:16px; box-shadow:0 0 32px #00fff7;">
+				   <button id="close-cv-modal" style="margin-top:1rem; padding:0.5rem 1.5rem; font-size:1.2rem; font-family:'Orbitron',sans-serif; background:linear-gradient(90deg,#00fff7,#ff00cc); color:#232526; border:none; border-radius:8px; cursor:pointer; box-shadow:0 0 8px #00fff7;">Close</button>
+			   </div>
+		   </div>
+		</div>
+	</section>
+	<section id="contact" class="contact">
+		<h2>Contact</h2>
+		<form id="contact-form">
+			<input type="text" placeholder="Your Name" required>
+			<input type="email" placeholder="Your Email" required>
+			<textarea placeholder="Your Message" required></textarea>
+			<button type="submit" class="btn">Send Message</button>
+		</form>
+	</section>
+	<footer>
+		<p>&copy; 2025 Sarabia. All rights reserved.</p>
+	</footer>
+	<script src="script.js"></script>
+</body>
+</html>
